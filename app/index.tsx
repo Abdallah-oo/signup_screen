@@ -1,5 +1,5 @@
 import { StatusBar } from "expo-status-bar";
-import { SignUpScreen } from "./src/screens/SignUpScreen";
+import { SignUpScreen } from "../src/screens/SignUpScreen";
 
 export default function App() {
   return (
